@@ -1584,89 +1584,6 @@
     "notities": ""
   },
   {
-    "id": "gevulde-aubergines-gehakt-paprika",
-    "titel": "Gevulde aubergines met gehakt en paprika",
-    "bron": "https://www.leukerecepten.nl/recepten/gevulde-aubergines-gehakt/",
-    "tijd": 55,
-    "porties": 3,
-    "tags": [],
-    "kenmerken": {
-      "basis": "groente",
-      "eiwit": "vlees",
-      "karakter": [
-        "comfort"
-      ],
-      "gewicht": "zwaar"
-    },
-    "ingredienten": [
-      {
-        "naam": "aubergine",
-        "hoeveelheid": "3"
-      },
-      {
-        "naam": "olijfolie",
-        "hoeveelheid": "om te bestrijken"
-      },
-      {
-        "naam": "gehakt",
-        "hoeveelheid": "300 g"
-      },
-      {
-        "naam": "ui",
-        "hoeveelheid": "1"
-      },
-      {
-        "naam": "knoflook",
-        "hoeveelheid": "1 teen"
-      },
-      {
-        "naam": "rode paprika",
-        "hoeveelheid": "1"
-      },
-      {
-        "naam": "kaneel",
-        "hoeveelheid": "snufje"
-      },
-      {
-        "naam": "oregano",
-        "hoeveelheid": "snufje"
-      },
-      {
-        "naam": "zout",
-        "hoeveelheid": "naar smaak"
-      },
-      {
-        "naam": "peper",
-        "hoeveelheid": "naar smaak"
-      },
-      {
-        "naam": "tomatenblokjes",
-        "hoeveelheid": "1 blik (400 g)"
-      },
-      {
-        "naam": "kalamata-olijven",
-        "hoeveelheid": "15"
-      },
-      {
-        "naam": "geraspte kaas",
-        "hoeveelheid": "handje"
-      },
-      {
-        "naam": "peterselie",
-        "hoeveelheid": "om te garneren",
-        "optioneel": true
-      }
-    ],
-    "bereiding": [
-      "Oven op 200 °C. Bestrijk de aubergines met olijfolie en bak ze 30 min, halverwege keren.",
-      "Fruit ui en knoflook, voeg het gehakt toe en bak rul en gaar. Bak de paprika in blokjes een paar minuten mee.",
-      "Breng op smaak met zout, peper, oregano en kaneel. Voeg de tomatenblokjes toe en laat ca. 10 min indikken. Roer als laatste de olijven in ringetjes erdoor.",
-      "Snijd de aubergines bijna helemaal doormidden, vouw open, vul met het gehaktmengsel en bestrooi met kaas.",
-      "Nog 15 min in de oven. Garneer met peterselie."
-    ],
-    "notities": "Paprika is Max' eigen toevoeging."
-  },
-  {
     "id": "gnocchi-spruitjes-bruine-boter",
     "titel": "Krokante gnocchi met spruitjes en bruine boter",
     "bron": "NYT Cooking",
@@ -3136,97 +3053,6 @@
     "notities": "Lekker bij een frittata met Griekse yoghurt, of als bijgerecht."
   },
   {
-    "id": "aubergines-vleesvulling",
-    "titel": "Gevulde aubergines met vleesvulling (berenjenas rellenas)",
-    "bron": "Kookboek (foto)",
-    "tijd": 70,
-    "porties": 4,
-    "tags": [],
-    "kenmerken": {
-      "basis": "groente",
-      "eiwit": "vlees",
-      "karakter": [
-        "comfort"
-      ],
-      "gewicht": "zwaar"
-    },
-    "ingredienten": [
-      {
-        "naam": "aubergine",
-        "hoeveelheid": "2 middelgrote, lang (ca. 500 g)"
-      },
-      {
-        "naam": "water",
-        "hoeveelheid": "1½ dl"
-      },
-      {
-        "naam": "olijfolie",
-        "hoeveelheid": "3–4 el"
-      },
-      {
-        "naam": "zout",
-        "hoeveelheid": "naar smaak"
-      },
-      {
-        "naam": "peper",
-        "hoeveelheid": "naar smaak"
-      },
-      {
-        "naam": "broodkruimels",
-        "hoeveelheid": "4 el vers"
-      },
-      {
-        "naam": "melk",
-        "hoeveelheid": "4 el vol"
-      },
-      {
-        "naam": "ui",
-        "hoeveelheid": "1 middelgrote"
-      },
-      {
-        "naam": "knoflook",
-        "hoeveelheid": "2 tenen"
-      },
-      {
-        "naam": "gehakt",
-        "hoeveelheid": "2 el (rundergehakt)"
-      },
-      {
-        "naam": "varkensgehakt",
-        "hoeveelheid": "250 g"
-      },
-      {
-        "naam": "tomaten",
-        "hoeveelheid": "1 middelgrote"
-      },
-      {
-        "naam": "kaneel",
-        "hoeveelheid": "½ tl"
-      },
-      {
-        "naam": "komijn",
-        "hoeveelheid": "¾ tl gemalen"
-      },
-      {
-        "naam": "eieren",
-        "hoeveelheid": "1, losgeklopt"
-      },
-      {
-        "naam": "manchego",
-        "hoeveelheid": "50 g, geraspt (of mahón)"
-      }
-    ],
-    "bereiding": [
-      "Halveer de aubergines in de lengte en snijd het vruchtvlees in. Doe het water en 1 el olie in een grote pan, leg de aubergines met de snijkant naar onder erin, zout en peper erop en deksel erop. Breng aan de kook en stoom ze 5–8 minuten zacht; controleer met een mes of ze zacht genoeg zijn. Laat ze afkoelen.",
-      "Week de broodkruimels in de melk.",
-      "Fruit de uisnippers in een andere koekenpan met de rest van de olie tot ze zacht zijn en kleur gaan krijgen. Roer er 30 seconden de knoflook door, voeg het gehakt toe en laat alles 3–5 minuten pruttelen.",
-      "Lepel het vruchtvlees uit de aubergines, hak het grof en meng het met de uitgeknepen broodkruimels.",
-      "Doe het gehakt erbij met zout, peper, kaneel en komijn en roer 5–8 minuten tot het gehakt rul is en van kleur verandert. Doe de auberginepulp en het broodkruim erbij en blijf roeren tot al het vocht verdampt is.",
-      "Roer er van het vuur af het ei door. Vul de halve aubergines met dit mengsel, bestrooi met de kaas en zet ze ca. 20 minuten in een oven van 180 °C. Dien heet op."
-    ],
-    "notities": "Van de Balearen. Kan als voor- of hoofdgerecht."
-  },
-  {
     "id": "viskoekjes-harissa-saffraan",
     "titel": "Viskoekjes met harissa en saffraan",
     "bron": "Kookboek (foto)",
@@ -3878,5 +3704,157 @@
       "Serveer met dotjes yoghurt en bestrooi met dille."
     ],
     "notities": "Marineren kan vooruit, tot 24 uur in de koelkast."
+  },
+  {
+    "id": "gevulde-courgettes-pijnboompitsalsa",
+    "titel": "Gevulde courgettes met pijnboompitsalsa (Ottolenghi)",
+    "bron": "Ottolenghi, Simple",
+    "tijd": 40,
+    "porties": 2,
+    "tags": [
+      "vega"
+    ],
+    "kenmerken": {
+      "basis": "groente",
+      "eiwit": "vega",
+      "karakter": [
+        "fris"
+      ],
+      "gewicht": "licht"
+    },
+    "ingredienten": [
+      {
+        "naam": "courgette",
+        "hoeveelheid": "2 grote (500 g), in de lengte gehalveerd"
+      },
+      {
+        "naam": "knoflook",
+        "hoeveelheid": "½ teen, geperst"
+      },
+      {
+        "naam": "eieren",
+        "hoeveelheid": "1 groot, losgeklopt"
+      },
+      {
+        "naam": "parmezaan",
+        "hoeveelheid": "40 g, fijn geraspt (of pecorino)"
+      },
+      {
+        "naam": "broodkruimels",
+        "hoeveelheid": "40 g vers zuurdesem (1 snee, korst mag mee)"
+      },
+      {
+        "naam": "cherrytomaten",
+        "hoeveelheid": "100 g, in vieren"
+      },
+      {
+        "naam": "citroen",
+        "hoeveelheid": "1 grote: 2 tl rasp + 1 el sap"
+      },
+      {
+        "naam": "verse oregano",
+        "hoeveelheid": "4 el fijngehakt + een paar blaadjes extra (5 g)"
+      },
+      {
+        "naam": "pijnboompitten",
+        "hoeveelheid": "35 g, licht geroosterd"
+      },
+      {
+        "naam": "olijfolie",
+        "hoeveelheid": "3 el"
+      },
+      {
+        "naam": "zout",
+        "hoeveelheid": "naar smaak"
+      }
+    ],
+    "bereiding": [
+      "Oven op 230 °C hetelucht.",
+      "Hol de courgettes met een dessertlepel uit tot kanovorm; schraap ze niet helemaal leeg, laat een wand van ca. 1 cm staan zodat ze hun vorm houden. Knijp zoveel mogelijk vocht uit het uitgeschepte vruchtvlees.",
+      "Vulling: hak het vruchtvlees en doe het in een kom met de knoflook, het ei, de parmezaan, de broodkruimels en ¼ tl zout. Knijp de tomaatjes met je handen fijn, voeg ze toe en meng alles door elkaar.",
+      "Salsa-basis: meng in een klein kommetje de citroenrasp, de gehakte oregano en de pijnboompitten.",
+      "Leg de uitgeholde courgettes met de snijkant naar boven in een ovenschaal. Besprenkel met 1 el olijfolie en bestrooi met ⅛ tl zout. Schep de vulling in de holtes en bak ca. 20 min tot de vulling gestold en goudbruin is.",
+      "Maak intussen de salsa af: roer het citroensap, de overige 2 el olijfolie en ⅛ tl zout door het oregano-pijnboompitmengsel.",
+      "Laat de courgettes iets afkoelen, lepel de salsa erover en strooi er wat extra oreganoblaadjes op."
+    ],
+    "notities": "2 personen als hoofdgerecht, 4 als bijgerecht. Vulling kan een dag vooruit."
+  },
+  {
+    "id": "bulgur-paddenstoelen-feta",
+    "titel": "Bulgur met paddenstoelen en feta (Ottolenghi)",
+    "bron": "Ottolenghi, Simple",
+    "tijd": 45,
+    "porties": 2,
+    "tags": [
+      "vega"
+    ],
+    "kenmerken": {
+      "basis": "graan",
+      "eiwit": "vega",
+      "karakter": [
+        "comfort"
+      ],
+      "gewicht": "licht"
+    },
+    "ingredienten": [
+      {
+        "naam": "bulgur",
+        "hoeveelheid": "150 g"
+      },
+      {
+        "naam": "olijfolie",
+        "hoeveelheid": "65 ml"
+      },
+      {
+        "naam": "ui",
+        "hoeveelheid": "1 grote (170 g), fijn gesneden"
+      },
+      {
+        "naam": "komijnzaad",
+        "hoeveelheid": "1 tl"
+      },
+      {
+        "naam": "gemengde paddenstoelen",
+        "hoeveelheid": "500 g, in plakjes van 4–5 mm"
+      },
+      {
+        "naam": "gedroogde tijm",
+        "hoeveelheid": "2 el verse blaadjes (of 2 tl gedroogd)"
+      },
+      {
+        "naam": "balsamicoazijn",
+        "hoeveelheid": "2 el"
+      },
+      {
+        "naam": "dille",
+        "hoeveelheid": "10 g, grof gehakt + extra"
+      },
+      {
+        "naam": "feta",
+        "hoeveelheid": "60 g, in stukjes van 1–2 cm"
+      },
+      {
+        "naam": "chilivlokken",
+        "hoeveelheid": "1 tl Urfa (of ½ tl gewone)"
+      },
+      {
+        "naam": "zout",
+        "hoeveelheid": "naar smaak"
+      },
+      {
+        "naam": "peper",
+        "hoeveelheid": "naar smaak"
+      }
+    ],
+    "bereiding": [
+      "Spoel de bulgur af en doe hem in een grote kom. Roer er ¼ tl zout en flink wat peper door en giet er 250 ml kokend water over. Afdekken en 20 min laten staan tot de bulgur zacht is. Giet achtergebleven vocht af.",
+      "Verhit 2 el olijfolie in een grote sauteerpan op middelhoog vuur. Bak de ui 7–8 min tot zacht en gekarameliseerd. Voeg ½ tl komijnzaad toe en bak 1–2 min tot donker goudbruin. Schep de ui uit de pan.",
+      "Doe nog 2 el olie in dezelfde pan en zet het vuur hoog. Bak de paddenstoelen met ½ tl zout 6–7 min, regelmatig roerend, tot ze bruin en zacht zijn.",
+      "Voeg de rest van het komijnzaad en de tijm toe en bak ca. 1 min al roerend door.",
+      "Schenk de balsamicoazijn erbij en kook ca. 30 sec tot hij bijna helemaal is ingekookt.",
+      "Roer de bulgur, de ui, de dille, de feta en de chilivlokken erdoor tot alles warm is. Haal van het vuur.",
+      "Schep op een schaal of twee borden, bestrooi met extra dille en besprenkel met de rest van de olie."
+    ],
+    "notities": "2 personen als hoofdgerecht, 4 als bijgerecht. Lekker met gewokte bladgroente erbij."
   }
 ]
