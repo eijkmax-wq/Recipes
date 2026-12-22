@@ -4317,5 +4317,84 @@
       "Kook de pasta beetgaar, giet snel af en schep hem door de saus met de laatste el olie. Breng op smaak, garneer eventueel met gehakte kruiden en serveer."
     ],
     "notities": "3 tot 6 personen, afhankelijk van hoe hongerig je bent. Het origineel noemt ook gestoofde tomaten; hele tomaten uit blik werken prima."
+  },
+  {
+    "id": "pasta-alla-norma",
+    "titel": "Pasta alla Norma (Ottolenghi)",
+    "bron": "Ottolenghi, Simple",
+    "tijd": 50,
+    "porties": 4,
+    "tags": [
+      "vega"
+    ],
+    "kenmerken": {
+      "basis": "pasta",
+      "eiwit": "vega",
+      "karakter": [
+        "comfort"
+      ],
+      "gewicht": "zwaar"
+    },
+    "ingredienten": [
+      {
+        "naam": "aubergine",
+        "hoeveelheid": "3 (900 g)"
+      },
+      {
+        "naam": "olijfolie",
+        "hoeveelheid": "105 ml (75 ml voor de oven, 30 ml voor de saus)"
+      },
+      {
+        "naam": "knoflook",
+        "hoeveelheid": "5 tenen, dun gesneden"
+      },
+      {
+        "naam": "gedroogde rode pepertjes",
+        "hoeveelheid": "1–2 milde (of snuf chilivlokken)"
+      },
+      {
+        "naam": "gepelde tomaten",
+        "hoeveelheid": "2 blikken van 400 g pruimtomaten"
+      },
+      {
+        "naam": "verse oregano",
+        "hoeveelheid": "5 grote takjes (8 g), of 1 tl gedroogd"
+      },
+      {
+        "naam": "suiker",
+        "hoeveelheid": "1 tl"
+      },
+      {
+        "naam": "spaghetti",
+        "hoeveelheid": "500 g"
+      },
+      {
+        "naam": "ricotta salata",
+        "hoeveelheid": "75 g, geschaafd (of pecorino romano)"
+      },
+      {
+        "naam": "basilicum",
+        "hoeveelheid": "20 g, gescheurd"
+      },
+      {
+        "naam": "zout",
+        "hoeveelheid": "¾ tl + ½ tl"
+      },
+      {
+        "naam": "peper",
+        "hoeveelheid": "naar smaak"
+      }
+    ],
+    "bereiding": [
+      "Oven op 220 °C hetelucht. Schil de aubergines met een dunschiller in lange, afwisselende repen van boven naar beneden, zodat ze gestreept zijn als zebra's. Snijd ze in plakken van 1 cm en meng met 75 ml olie, ¾ tl zout en flink wat peper.",
+      "Verdeel de plakken met ruimte ertussen over twee met bakpapier beklede bakplaten en rooster 30–35 min tot ze diep goudbruin zijn. Laat afkoelen.",
+      "Verhit de resterende 30 ml olie in een pan op middelhoog vuur. Bak de knoflook en de pepertjes 1–2 min al roerend tot de knoflook goudbruin is, maar niet verbrand.",
+      "Voeg de tomaten, oregano, suiker, ½ tl zout en peper toe. Zet het vuur op middel-laag en laat ca. 10 min indikken.",
+      "Haal de oreganotakjes eruit, roer de geroosterde aubergine erdoor en haal de pan van het vuur.",
+      "Kook de spaghetti volgens de verpakking. Houd ca. 150 ml kookwater apart en giet af.",
+      "Schep de spaghetti door de saus met tweederde van de kaas en de basilicum. Te dik? Voeg 2–3 el kookwater toe.",
+      "Verdeel over vier kommen en bestrooi met de rest van de kaas en basilicum."
+    ],
+    "notities": "Overgetypte versies verschillen: sommige noemen 300 g spaghetti en 45 g kaas in plaats van 500 g en 75 g. Check het boek als je precies wilt zijn."
   }
 ]
