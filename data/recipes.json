@@ -3856,5 +3856,92 @@
       "Schep op een schaal of twee borden, bestrooi met extra dille en besprenkel met de rest van de olie."
     ],
     "notities": "2 personen als hoofdgerecht, 4 als bijgerecht. Lekker met gewokte bladgroente erbij."
+  },
+  {
+    "id": "sesamkip-cashewnoten-dadels",
+    "titel": "Sesamkip met cashewnoten en dadels",
+    "bron": "NYT Cooking (Melissa Clark, Sesame Chicken With Cashews and Dates)",
+    "tijd": 25,
+    "porties": 5,
+    "tags": [],
+    "kenmerken": {
+      "basis": "rijst",
+      "eiwit": "kip",
+      "karakter": [
+        "pittig",
+        "comfort"
+      ],
+      "gewicht": "zwaar"
+    },
+    "ingredienten": [
+      {
+        "naam": "sesamolie",
+        "hoeveelheid": "4 el geroosterde"
+      },
+      {
+        "naam": "gember",
+        "hoeveelheid": "5 cm vers, in ca. 12 plakjes"
+      },
+      {
+        "naam": "knoflook",
+        "hoeveelheid": "6–8 tenen, geplet"
+      },
+      {
+        "naam": "lente-ui",
+        "hoeveelheid": "1 bos, in stukken van 5 cm"
+      },
+      {
+        "naam": "chilivlokken",
+        "hoeveelheid": "½ tl (of 3–4 gedroogde rode pepertjes)"
+      },
+      {
+        "naam": "kippendijen",
+        "hoeveelheid": "900 g zonder bot, in stukken van 5 cm"
+      },
+      {
+        "naam": "cashewnoten",
+        "hoeveelheid": "70 g, geroosterd"
+      },
+      {
+        "naam": "rijstwijn",
+        "hoeveelheid": "80 ml (of droge sherry)"
+      },
+      {
+        "naam": "sojasaus",
+        "hoeveelheid": "3 el donkere (of tamari)"
+      },
+      {
+        "naam": "dadels",
+        "hoeveelheid": "4, ontpit en in dunne plakjes"
+      },
+      {
+        "naam": "basilicum",
+        "hoeveelheid": "60 g verse blaadjes (of koriander, of een mix)"
+      },
+      {
+        "naam": "rijstazijn",
+        "hoeveelheid": "naar smaak (of limoensap)"
+      },
+      {
+        "naam": "rijst",
+        "hoeveelheid": "om erbij te serveren"
+      },
+      {
+        "naam": "zout",
+        "hoeveelheid": "naar smaak"
+      },
+      {
+        "naam": "peper",
+        "hoeveelheid": "naar smaak"
+      }
+    ],
+    "bereiding": [
+      "Bestrooi de kip met zout en peper. Verhit een wok of grote koekenpan minstens 2 min op hoog vuur tot hij echt heet is.",
+      "Doe er 2 el sesamolie in en zwenk de pan rond. Voeg gember, knoflook, lente-ui en de pepertjes toe en roerbak 2–3 min tot de knoflook aan de randjes goudbruin is.",
+      "Voeg de overige 2 el olie, de kip en de cashewnoten toe. Roerbak 4–5 min tot de kip begint te kleuren; zet het vuur lager als de noten te snel bruin worden.",
+      "Voeg de rijstwijn, sojasaus en dadels toe en laat 5–7 min sudderen tot de saus stroperig is en de kip gaar.",
+      "Roer de kruiden erdoor, maak af met een scheutje rijstazijn of limoensap en serveer op rijst."
+    ],
+    "notities": "Met kipfilet in plaats van dijen: roerbak die maar ca. 2 min voordat je de rijstwijn toevoegt."
   }
 ]
