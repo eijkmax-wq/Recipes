@@ -1873,7 +1873,7 @@
   {
     "id": "rendang-daging",
     "titel": "Rendang daging (runderrendang)",
-    "bron": "NYT Cooking",
+    "bron": "NYT Cooking (Lara Lee, Rendang Daging)",
     "tijd": 180,
     "porties": 4,
     "tags": [],
@@ -4248,5 +4248,74 @@
       "Giet de saus in een middelgrote ovenschaal, verdeel de knoedels erin en bak 20 min tot de saus borrelt. Bestrooi met de rest van de basilicum en de olijven, rasp er parmezaan over en dien op."
     ],
     "notities": "De saus kun je tot 3 dagen vooruit maken (koelkast) of een maand invriezen. Het knoedeldeeg kan een paar uur vooruit. Lekker met spaghetti, rijst of gesauteerde bladgroenten."
+  },
+  {
+    "id": "pasta-puttanesca-bittman",
+    "titel": "Pasta puttanesca (Mark Bittman)",
+    "bron": "NYT Cooking (Mark Bittman, Pasta Puttanesca)",
+    "tijd": 30,
+    "porties": 3,
+    "tags": [],
+    "kenmerken": {
+      "basis": "pasta",
+      "eiwit": "vis",
+      "karakter": [
+        "pittig"
+      ],
+      "gewicht": "licht"
+    },
+    "ingredienten": [
+      {
+        "naam": "olijfolie",
+        "hoeveelheid": "3 el + 1 el"
+      },
+      {
+        "naam": "knoflook",
+        "hoeveelheid": "3 tenen of meer, licht geplet"
+      },
+      {
+        "naam": "ansjovis",
+        "hoeveelheid": "3 filets of meer"
+      },
+      {
+        "naam": "gepelde tomaten",
+        "hoeveelheid": "1 blik (800 g) hele tomaten"
+      },
+      {
+        "naam": "zwarte olijven",
+        "hoeveelheid": "90 g ontpit, liefst in olie gerijpt"
+      },
+      {
+        "naam": "kappertjes",
+        "hoeveelheid": "2 el"
+      },
+      {
+        "naam": "chilivlokken",
+        "hoeveelheid": "naar smaak"
+      },
+      {
+        "naam": "linguine",
+        "hoeveelheid": "225 g (of andere lange pasta)"
+      },
+      {
+        "naam": "peterselie",
+        "hoeveelheid": "handje, gehakt",
+        "optioneel": true
+      },
+      {
+        "naam": "zout",
+        "hoeveelheid": "naar smaak"
+      },
+      {
+        "naam": "peper",
+        "hoeveelheid": "naar smaak"
+      }
+    ],
+    "bereiding": [
+      "Breng een pan water aan de kook en zout het. Verwarm in een koekenpan op middel-laag vuur 2 el olie met de knoflook en de ansjovis. Bak al roerend tot de knoflook lichtgoud is.",
+      "Laat de tomaten uitlekken en knijp ze fijn met een vork of je handen. Doe ze in de pan met wat zout en peper. Zet het vuur op middelhoog en kook ca. 10 min al roerend tot de tomaten uiteenvallen en de saus indikt. Roer de olijven, kappertjes en chilivlokken erdoor en laat doorsudderen.",
+      "Kook de pasta beetgaar, giet snel af en schep hem door de saus met de laatste el olie. Breng op smaak, garneer eventueel met gehakte kruiden en serveer."
+    ],
+    "notities": "3 tot 6 personen, afhankelijk van hoe hongerig je bent. Het origineel noemt ook gestoofde tomaten; hele tomaten uit blik werken prima."
   }
 ]
